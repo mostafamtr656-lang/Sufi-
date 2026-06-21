@@ -1,0 +1,10 @@
+{
+  "app": "4Gamer",
+  "mods": [
+    {
+      "name": "Test Mod",
+      "version": "1.0",
+      "url": "https://example.com/mod.bin"
+    }
+  ]
+}
